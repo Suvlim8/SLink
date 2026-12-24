@@ -1,26 +1,21 @@
 [
   {
     "Author": "AutoHuntTrain contributors",
-    "Name": "STrainHelper",
+    "Name": "SLink",
     "InternalName": "STrainHelper",
-    "AssemblyVersion": "0.2.3.0",
+    "AssemblyVersion": "0.2.7.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "独立 S 车：Sonar、鸟窝、熊站与倒数播报",
-    "Description": "S 怪连车小工具。支持 Sonar、本地血量和人数、鸟窝与熊站手动发现、版本筛选、无坐标报站、备注感谢、ET 与可调倒数。使用 /sht 打开，无需导航插件。",
-    "Tags": [
-      "hunt",
-      "S-rank",
-      "Sonar",
-      "狩猎"
-    ],
+    "Punchline": "个人工具",
+    "Description": "输入 /sht 打开。",
+    "Tags": [],
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
-    "RepoUrl": "https://github.com/adamina0088-max/STrainHelper",
-    "IconUrl": "https://raw.githubusercontent.com/adamina0088-max/STrainHelper/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/adamina0088-max/STrainHelper/main/STrainHelper-0.2.3-CN-API15.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/adamina0088-max/STrainHelper/main/STrainHelper-0.2.3-CN-API15.zip",
+    "RepoUrl": "https://github.com/Suvlim8/SLink",
+    "IconUrl": "https://raw.githubusercontent.com/Suvlim8/SLink/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.7.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.7.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797973547"
+    "LastUpdate": "1798097724"
   }
 ]
