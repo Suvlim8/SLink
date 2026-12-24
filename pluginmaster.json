@@ -1,9 +1,9 @@
 [
   {
-    "Author": "AutoHuntTrain contributors",
+    "Author": "Suvlim&GPT",
     "Name": "SLink",
     "InternalName": "STrainHelper",
-    "AssemblyVersion": "0.2.7.0",
+    "AssemblyVersion": "0.2.8.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "个人工具",
@@ -13,9 +13,9 @@
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/Suvlim8/SLink",
     "IconUrl": "https://raw.githubusercontent.com/Suvlim8/SLink/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.7.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.8.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798097724"
+    "LastUpdate": "1798098619"
   }
 ]
