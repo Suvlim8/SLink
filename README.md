@@ -9,7 +9,7 @@
 3. 打开插件安装器，搜索 `STrainHelper` 并安装。
 
 ```text
-https://raw.githubusercontent.com/adamina0088-max/STrainHelper/main/pluginmaster.json
+https://raw.githubusercontent.com/Suvlim8/STrainHelper/main/pluginmaster.json
 ```
 
 ## 使用提示
