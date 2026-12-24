@@ -3,7 +3,7 @@
     "Author": "Suvlim&GPT",
     "Name": "SLink",
     "InternalName": "STrainHelper",
-    "AssemblyVersion": "0.2.8.0",
+    "AssemblyVersion": "0.2.9.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "个人工具",
@@ -12,10 +12,10 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/Suvlim8/SLink",
-    "IconUrl": "https://raw.githubusercontent.com/Suvlim8/SLink/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.8.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.8.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Suvlim8/SLink/main/icon.png?v=0.2.9",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.9.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Suvlim8/SLink/main/SLink-0.2.9.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798098619"
+    "LastUpdate": "1798101245"
   }
 ]
